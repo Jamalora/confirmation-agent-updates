@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "notes": "",
-  "pub_date": "2026-12-10T12:56:19.701Z",
+  "pub_date": "2026-12-15T10:21:20.928Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZHpDMlMvL0dqOEhvK2x0UW5ZakhhQ0NlZmJIcXRvSHQ4Y2xucnZFUVQweFFuU3YycUhwYllCaWQ0WUJxcmQxNk1NbUpqRE9WY29rR1JyZ0ViQk15dnZ1bEsra2x3WkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA3Mzc1CWZpbGU6TU9GQVZPXzEuMS4xX3g2NC1zZXR1cC5leGUKckcvOGIwUmJnVm1CNGF2UEtqdUZ2em94WGlzL2RUVXpHWUNpVXMxV1JnSlpkNHBUa1dHZGZWQVE3NWRWVzROV1ZBM0JSK3JOWC9heXlsRGtuNm5oQWc9PQo=",
-      "url": "https://jamalora.github.io/confirmation-agent-updates/MOFAVO_1.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZHpDMlMvL0dqOFB1bzREQWJ0NUFXeEc4OHBjclFlSGJXM1hHNlFXVmo3azRKZ1dVaXRpOTJ2VmhHcUVHbFZySHNhT3l5b2dPeWUySzlnWVRCdFpBSGhRdHdndzRKbVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMwMDc0CWZpbGU6TU9GQVZPXzEuMS4yX3g2NC1zZXR1cC5leGUKcmRKV2RIaUplZ0tvUDZhdTJvZHNjMGRPMW84NElPRWFiUjZZa3hhai8rQ1lmcUVoMWY5VzUxMUhTb211YkJKaWd5K1ZRSWo0aXFKTjJNM1dqSGdSQnc9PQo=",
+      "url": "https://jamalora.github.io/confirmation-agent-updates/MOFAVO_1.1.2_x64-setup.exe"
     }
   }
 }
